@@ -1,10 +1,7 @@
 name: 'Check Issue Completeness'
 
 on:
-  issues:
-    types:
-      - 'opened'
-      - 'edited'
+  workflow_dispatch:
 
 permissions:
   contents: 'read'

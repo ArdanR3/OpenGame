@@ -1,11 +1,6 @@
 name: 'Release'
 
 on:
-  schedule:
-    # Runs every day at midnight UTC for the nightly release.
-    - cron: '0 0 * * *'
-    # Runs every Tuesday at 23:59 UTC for the preview release.
-    - cron: '59 23 * * 2'
   workflow_dispatch:
     inputs:
       version:

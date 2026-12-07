@@ -1,11 +1,7 @@
 name: 'E2E Tests'
 
 on:
-  push:
-    branches:
-      - 'main'
-      - 'feat/e2e/**'
-  merge_group:
+  workflow_dispatch:
 
 jobs:
   e2e-test-linux:

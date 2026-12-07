@@ -1,9 +1,6 @@
 name: 'Terminal Bench Tests'
 
 on:
-  push:
-    branches:
-      - 'feat/tbench*'
   workflow_dispatch:
     inputs:
       version:
@@ -11,8 +8,6 @@ on:
         required: true
         type: 'string'
         default: 'latest'
-  release:
-    types: ['published']
 
 jobs:
   terminal-bench:
